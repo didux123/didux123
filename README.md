@@ -1,27 +1,3 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=900&color=2F81F7&center=true&vCenter=true&width=600&lines=didux123+%E2%80%94+product+%26+code;Python+%C2%B7+TypeScript+%C2%B7+Swift+%C2%B7+ESP8266" alt="didux123" />
-
-<br/>
-
-<a href="https://github.com/didux123?tab=repositories"><img src="https://img.shields.io/badge/Projets-60%2B-2F81F7?style=flat-square&labelColor=161b22" alt="Projets" /></a>
-<img src="https://img.shields.io/badge/Focus-IA%20appliqu%C3%A9e%20%26%20embarqu%C3%A9-2F81F7?style=flat-square&labelColor=161b22" alt="Focus" />
-
-</div>
-
----
-
-### 🛠️ Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,nextjs,react,tailwind,swift,fastapi,nodejs&theme=dark" alt="stack 1" />
-<br/>
-<img src="https://skillicons.dev/icons?i=docker,postgres,supabase,arduino,raspberrypi,linux,git,githubactions,vercel&theme=dark" alt="stack 2" />
-
-</div>
-
----
 
 ### 📌 Projets mis en avant
 
